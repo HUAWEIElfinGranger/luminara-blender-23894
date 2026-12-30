@@ -1,0 +1,160 @@
+{
+  "version": "1.0",
+  "blender": "5.0.0",
+  "reference": {
+    "actions": 16,
+    "bones": 76,
+    "channels": 180,
+    "checks_on_controls": 13005,
+    "curves": 62,
+    "editable_modifiers": 269,
+    "faces": 629375,
+    "gain_test": {
+      "Fan": 0.76604,
+      "Lift": 0.334,
+      "Optics": 1.682,
+      "Trail": 0.37461
+    },
+    "keys": 3420,
+    "materials": 16,
+    "max_channel_error": 3.6384286121051337e-32,
+    "max_pose_error": 1.9073486328125e-06,
+    "meshes": 618,
+    "mounted": 502,
+    "reuse": {
+      "clips": 16,
+      "max_error": 0,
+      "values": 1440
+    },
+    "strips": 32,
+    "tracks": 4
+  },
+  "recipe": {
+    "distinct": 256,
+    "samples": 2304,
+    "control_checks": 103680,
+    "output_matrices": 87552,
+    "max_error": 1.430511474609375e-06
+  },
+  "practice": {
+    "actions": 16,
+    "bones": 76,
+    "channels": 180,
+    "checks_on_controls": 13005,
+    "curves": 62,
+    "editable_modifiers": 269,
+    "faces": 629375,
+    "keys": 3420,
+    "materials": 16,
+    "max_channel_error": 3.6384286121051337e-32,
+    "max_pose_error": 8.505582809448242e-05,
+    "meshes": 618,
+    "mounted": 502,
+    "strips": 32,
+    "tracks": 4
+  },
+  "counterexamples": {
+    "wronggain": "gain Fan",
+    "muted": "clip Optics / 5",
+    "source": "source channel or handle changed",
+    "hide": "geometry, visibility or bone mount",
+    "swap": "clip Fan / 1",
+    "timing": "time map Trail • Jet",
+    "driver": "driver type",
+    "unchanged": "gain Fan"
+  },
+  "video": {
+    "frames": 288,
+    "distinct": 288,
+    "fps": 24,
+    "duration": 12,
+    "resolution": [
+      1280,
+      960
+    ],
+    "mean_range": [
+      63.68533420138889,
+      64.84497829861111
+    ],
+    "std_min": 57.21191548338559,
+    "delta_range": [
+      1.0340711805555556,
+      10.966662326388889
+    ],
+    "fastest_frame": 128,
+    "seam": 1.843923611111111,
+    "fingerprint": "7dba2fd15d280ab46698d86ae889f62c2951e4a003e605ec813c23c497747604",
+    "source_count": 288,
+    "source_mean": 2.125588346881631,
+    "worst_source_mean": 2.211882595486111,
+    "peak_bad_component_fraction": 0.0021223958333333333
+  },
+  "geometry": {
+    "frames": 288,
+    "identical_signatures": 288,
+    "geometry_signature": "bd01671b11eba635bd33e5871cbea785a86af729fc5161879fa1e5542d8c928b",
+    "base_surface": "e8d550f4a214c0b38626dd7910b995bb9f63c78eb885535189f2fd3d1bbefe7f",
+    "visible_and_camera_enabled": true,
+    "pieces": 502,
+    "vertices": 658808,
+    "bones": 38,
+    "poses": 1153,
+    "rate": 4,
+    "pairs_per_pose": 112696,
+    "aabb_candidates": 257124,
+    "unique_bvh": 191135,
+    "minimum_plinth_gap": 0.5292899477512275,
+    "screen_min": [
+      0.18877175874653046,
+      0.13903438195760537
+    ],
+    "screen_max": [
+      0.796467174905707,
+      0.949457770950326
+    ],
+    "max_mount_error": 9.159015492699041e-07,
+    "loop_error": 1.9631810664912064e-32,
+    "unintended": {}
+  },
+  "practice_geometry": {
+    "frames": 288,
+    "identical_signatures": 288,
+    "geometry_signature": "bd01671b11eba635bd33e5871cbea785a86af729fc5161879fa1e5542d8c928b",
+    "base_surface": "e8d550f4a214c0b38626dd7910b995bb9f63c78eb885535189f2fd3d1bbefe7f",
+    "visible_and_camera_enabled": true,
+    "pieces": 502,
+    "vertices": 658808,
+    "bones": 38,
+    "poses": 577,
+    "rate": 2,
+    "pairs_per_pose": 112696,
+    "aabb_candidates": 113735,
+    "unique_bvh": 82816,
+    "minimum_plinth_gap": 0.48884533195581803,
+    "screen_min": [
+      0.195490937334294,
+      0.13903438195760537
+    ],
+    "screen_max": [
+      0.7830006463564113,
+      0.949457770950326
+    ],
+    "max_mount_error": 9.159015492699041e-07,
+    "loop_error": 1.6534803393142283e-07,
+    "unintended": {}
+  },
+  "regenerated_from_source": true,
+  "reference_geometry_reproduced": true,
+  "ordered_face_data_may_differ": true,
+  "geometry_comparison": {
+    "total_objects": 680,
+    "total_vertices": 792514,
+    "max_local_difference": 0.0,
+    "max_matrix_difference": 0.0,
+    "changed_vertex_count": 0,
+    "topology_matched": true,
+    "face_count": 805025,
+    "order_independent": true
+  },
+  "representative_recipe": "2031"
+}
